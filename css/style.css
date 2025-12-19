@@ -1,0 +1,52 @@
+h1 {
+    font-family: "bouba-round-variable", sans-serif;
+    font-variation-settings: 'wght' 400;
+    color: #ffffff;
+    font-size: 48px;
+    margin: 30px;
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    background: #001f3f;
+    overflow: hidden;
+}
+
+.snowflake {
+    position: absolute;
+    top: -15px;
+    color: white;
+    font-size: 1em;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+    to {
+        /**vh means full height of the viewport (device)*/
+        transform: translateY(100vh);
+    }
+}
+
+
+.snowman-img {
+    margin-left: 30%;
+}
+
+/*for draggable*/
+#mydiv {
+    position: absolute;
+    z-index: 9;
+    background-color: #f1f1f1;
+    border: 1px solid #d3d3d3;
+    text-align: center;
+}
+
+#mydivheader {
+    padding: 10px;
+    cursor: move;
+    z-index: 10;
+    color: #fff;
+}
